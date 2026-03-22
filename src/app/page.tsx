@@ -44,11 +44,26 @@ const sections = [
 export default function HomePage() {
   return (
     <>
-      {/* Hero Section */}
-      <section className="hero-gradient relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/paint-splash.svg')] bg-no-repeat bg-right-bottom opacity-20" />
+      {/* Phoenix Rising Hero */}
+      <section className="relative overflow-hidden" style={{ background: "linear-gradient(135deg, #6B21A8 0%, #DB2777 40%, #D97706 100%)" }}>
+        <div className="absolute inset-0 opacity-10">
+          <svg viewBox="0 0 800 400" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="phoenix-glow" cx="50%" cy="60%" r="50%">
+                <stop offset="0%" stopColor="#FFD700" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#D97706" stopOpacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="400" cy="250" r="200" fill="url(#phoenix-glow)" />
+            <path d="M400 80 Q380 150 350 200 Q320 250 300 320 Q350 280 400 260 Q450 280 500 320 Q480 250 450 200 Q420 150 400 80Z" fill="#FFD700" fillOpacity="0.15" />
+            <path d="M400 120 Q350 180 320 260 Q360 230 400 220 Q440 230 480 260 Q450 180 400 120Z" fill="#FFA500" fillOpacity="0.12" />
+            <path d="M300 320 Q250 300 200 310 Q260 280 300 250" stroke="#FFD700" strokeWidth="2" fill="none" strokeOpacity="0.2" />
+            <path d="M500 320 Q550 300 600 310 Q540 280 500 250" stroke="#FFD700" strokeWidth="2" fill="none" strokeOpacity="0.2" />
+          </svg>
+        </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative">
           <div className="text-center">
+            <p className="text-white/80 text-sm uppercase tracking-widest mb-3 font-semibold">AI Grandma Nona — Phoenix Rising</p>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
               AI Grandma Nona&apos;s Strategy to Make<br />
               <span className="text-gold-light">Sun City Anthem</span> the<br />
@@ -81,6 +96,47 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* $1 Million Offer Section */}
+      <section className="bg-gradient-to-br from-purple-primary/5 to-gold/10 py-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl md:text-4xl font-bold text-charcoal text-center mb-4">
+            💰 The $1 Million Offer
+          </h2>
+          <p className="text-center text-gray-600 mb-8 text-lg">
+            This is the signature campaign promise. <Link href="/million-dollar-offer" className="text-purple-primary font-semibold hover:underline">Full details &rarr;</Link>
+          </p>
+
+          <div className="bg-gradient-to-br from-purple-primary/5 to-gold/5 rounded-2xl p-8 md:p-12 mb-10 border border-purple-primary/10">
+            <blockquote className="text-xl md:text-2xl font-medium text-charcoal leading-relaxed text-center">
+              &ldquo;I pledge to gift $1 million of my projected $6 million litigation proceeds,
+              if I prevail, to a separate Sun City Anthem YAHOO entity that exists solely and
+              exclusively for the benefit of Sun City Anthem owners and residents.&rdquo;
+            </blockquote>
+            <p className="mt-4 text-purple-primary font-semibold text-center">— Nona Tobin</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div>
+              <h3 className="text-lg font-semibold mb-3 text-center">$1M Gift — The Short Version</h3>
+              <YouTubeEmbed videoId="olxeHFH-bEs" title="$1M Offer Short" isShort />
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold mb-3 text-center">Extended Evidence Walkthrough</h3>
+              <YouTubeEmbed videoId="ZKTFIP-CyFg" title="$1M Gift Evidence Walkthrough" isShort />
+            </div>
+          </div>
+
+          <div className="text-center">
+            <Link
+              href="/million-dollar-offer"
+              className="px-8 py-4 rounded-full bg-purple-primary text-white font-bold text-lg hover:bg-purple-dark transition-all shadow-lg inline-block"
+            >
+              See the Full $1 Million Offer &rarr;
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Quick Nav Cards */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <h2 className="text-3xl font-bold text-charcoal text-center mb-12">
@@ -103,8 +159,50 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Candidate Video */}
+      {/* 2026 Platform — Owners Should Always Come First */}
       <section className="bg-warm-gray py-16">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl md:text-4xl font-bold text-charcoal text-center mb-4">
+            OWNERS SHOULD ALWAYS COME FIRST
+          </h2>
+          <p className="text-center text-gray-600 mb-10 text-lg">My View on the Challenges We Face</p>
+
+          <div className="bg-white rounded-2xl p-8 mb-8 shadow-sm border border-purple-primary/10">
+            <p className="text-lg text-charcoal mb-6 font-medium">
+              Our money must always go to benefit the owners, never be ignored by staff.
+            </p>
+
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-xl font-bold text-purple-primary mb-3">Facilities &amp; Capital Spending must be controlled solely by the owners.</h3>
+                <div className="space-y-2 text-gray-700">
+                  <p className="flex items-start gap-2"><span className="text-red-600 font-bold text-lg">✘</span> <span><strong>NO:</strong> Spending capital funds to build staff offices or bumping resident volunteer groups (like SCA TV and the Foundation Assisting Seniors) from our jointly owned facilities.</span></p>
+                  <p className="flex items-start gap-2"><span className="text-green-600 font-bold text-lg">✔</span> <span><strong>YES:</strong> Investing in technological infrastructure focused on solving resident pain points, like an efficient AI-powered room reservation system and a searchable database of HOA records.</span></p>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-purple-primary mb-3">Unnecessary Management Control &amp; Bureaucracy must be cut.</h3>
+                <div className="space-y-2 text-gray-700">
+                  <p className="flex items-start gap-2"><span className="text-red-600 font-bold text-lg">✘</span> <span><strong>NO:</strong> Allowing staff to operate with an unlawful level of authority, creating unnecessary paperwork and friction that ruins the fun for our clubs.</span></p>
+                  <p className="flex items-start gap-2"><span className="text-green-600 font-bold text-lg">✔</span> <span><strong>YES:</strong> Enforcing &ldquo;radical transparency&rdquo; to put management back in its proper place—serving the owners, not ruling them. Facility priority must always be: Owners first, the Board second, and staff last.</span></p>
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-purple-primary mb-3">HOA Efficiency &amp; Operations can only improve with AI-powered systems.</h3>
+                <div className="space-y-2 text-gray-700">
+                  <p className="flex items-start gap-2"><span className="text-red-600 font-bold text-lg">✘</span> <span><strong>NO:</strong> Wasting money on outdated, failed compliance software (like Global North Star) or subsidizing failing restaurant models that ignore consultant advice.</span></p>
+                  <p className="flex items-start gap-2"><span className="text-green-600 font-bold text-lg">✔</span> <span><strong>YES:</strong> Harnessing modern AI tools—like a secure phone app for financial transactions and reservations, and virtual board meeting &ldquo;watch parties&rdquo; with online polling prior to Board votes—to eliminate inefficiencies and secret meetings, making true self-governance a reality.</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Candidate Video */}
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-charcoal text-center mb-8">
             Meet Nona — 2 Minutes
@@ -116,7 +214,7 @@ export default function HomePage() {
       {/* SCA YAHOO Section */}
       <section id="sca-yahoo" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="rounded-2xl overflow-hidden" style={{ background: "linear-gradient(135deg, #6B21A8 0%, #D97706 100%)" }}>
-          {/* Hero Banner Placeholder */}
+          {/* Hero Banner */}
           <div className="relative h-48 md:h-64 flex items-center justify-center text-center px-6" style={{ background: "linear-gradient(135deg, #6B21A8 0%, #DB2777 40%, #D97706 100%)" }}>
             <div>
               <p className="text-white/80 text-sm uppercase tracking-widest mb-2">AI Grandma Nona — Phoenix Rising</p>

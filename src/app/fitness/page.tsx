@@ -5,41 +5,8 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Fitness Program Proposal",
   description:
-    "Bring back unlimited fitness classes, become a SilverSneakers affiliate, and make group classes free for all SCA residents.",
+    "Bring back unlimited fitness classes, become a SilverSneakers affiliate, and ensure facilities serve owners first at Sun City Anthem.",
 };
-
-const proposals = [
-  {
-    title: "Bring Back the Unlimited Class Pass",
-    desc: "Before 2019, residents could buy an unlimited class pass for $25/month or 45 classes for $45. We need to restore this affordable option that kept our community active and healthy.",
-    icon: "🏋️",
-  },
-  {
-    title: "Become a SilverSneakers Affiliate",
-    desc: "The majority of SCA members are eligible for SilverSneakers through Medicare Advantage plans. As an affiliate, SCA would receive $3/visit reimbursement up to $30/month per member. This GENERATES revenue instead of costing money.",
-    icon: "🥇",
-  },
-  {
-    title: "Make Group Classes Free for All Residents",
-    desc: "Using SilverSneakers revenue plus the restored 20% Board subsidy, we can eliminate class fees entirely. Fitness shouldn't be a luxury — it's how we prevent injuries and delay degenerative diseases.",
-    icon: "🎉",
-  },
-  {
-    title: "Reactivate the Fitness Committee",
-    desc: "An owner-led Fitness Committee should manage resources and expand offerings. The people who USE the facilities should have a voice in how they're run.",
-    icon: "👥",
-  },
-  {
-    title: "Automate Class Registration",
-    desc: "Eliminate the manual registration process. Modern scheduling software reduces administrative burden and removes the need for an assistant fitness director position.",
-    icon: "📱",
-  },
-  {
-    title: "Fitness Director & Assistant Should Teach Classes",
-    desc: "Before 2017, fitness staff taught classes as part of their duties. We're paying for their expertise — residents should benefit from it directly.",
-    icon: "🎓",
-  },
-];
 
 export default function FitnessPage() {
   return (
@@ -65,22 +32,76 @@ export default function FitnessPage() {
           </p>
         </div>
 
-        <div className="grid gap-8 mb-12">
-          {proposals.map((p) => (
-            <div
-              key={p.title}
-              className="flex gap-4 p-6 rounded-xl border border-purple-primary/10 bg-white shadow-sm"
-            >
-              <div className="text-3xl flex-shrink-0">{p.icon}</div>
-              <div>
-                <h3 className="text-xl font-bold text-purple-primary mb-2">
-                  {p.title}
-                </h3>
-                <p className="text-gray-700">{p.desc}</p>
-              </div>
+        {/* Facilities — 2026 Platform ✘/✔ Format */}
+        <section className="mb-12">
+          <div className="bg-white rounded-2xl p-8 shadow-sm border border-purple-primary/10">
+            <h2 className="text-2xl font-bold text-purple-primary mb-4">
+              Facilities &amp; Capital Spending must be controlled solely by the owners.
+            </h2>
+            <div className="space-y-3 text-gray-700">
+              <p className="flex items-start gap-2">
+                <span className="text-red-600 font-bold text-lg flex-shrink-0">✘</span>
+                <span><strong>NO:</strong> Spending capital funds to build staff offices or bumping resident volunteer groups (like SCA TV and the Foundation Assisting Seniors) from our jointly owned facilities.</span>
+              </p>
+              <p className="flex items-start gap-2">
+                <span className="text-green-600 font-bold text-lg flex-shrink-0">✔</span>
+                <span><strong>YES:</strong> Investing in technological infrastructure focused on solving resident pain points, like an efficient AI-powered room reservation system and a searchable database of HOA records.</span>
+              </p>
             </div>
-          ))}
-        </div>
+          </div>
+        </section>
+
+        {/* SilverSneakers Proposals */}
+        <section className="mb-12">
+          <h2 className="text-2xl font-bold text-charcoal mb-6">SilverSneakers &amp; Fitness Proposals</h2>
+          <div className="grid gap-6">
+            {[
+              {
+                title: "Bring Back the Unlimited Class Pass",
+                desc: "Before 2019, residents could buy an unlimited class pass for $25/month or 45 classes for $45. We need to restore this affordable option that kept our community active and healthy.",
+                icon: "🏋️",
+              },
+              {
+                title: "Become a SilverSneakers Affiliate",
+                desc: "The majority of SCA members are eligible for SilverSneakers through Medicare Advantage plans. As an affiliate, SCA would receive $3/visit reimbursement up to $30/month per member. This GENERATES revenue instead of costing money.",
+                icon: "🥇",
+              },
+              {
+                title: "Make Group Classes Free for All Residents",
+                desc: "Using SilverSneakers revenue plus the restored 20% Board subsidy, we can eliminate class fees entirely. Fitness shouldn't be a luxury — it's how we prevent injuries and delay degenerative diseases.",
+                icon: "🎉",
+              },
+              {
+                title: "Reactivate the Fitness Committee",
+                desc: "An owner-led Fitness Committee should manage resources and expand offerings. The people who USE the facilities should have a voice in how they're run.",
+                icon: "👥",
+              },
+              {
+                title: "Automate Class Registration",
+                desc: "Eliminate the manual registration process. Modern scheduling software reduces administrative burden and removes the need for an assistant fitness director position.",
+                icon: "📱",
+              },
+              {
+                title: "Fitness Director & Assistant Should Teach Classes",
+                desc: "Before 2017, fitness staff taught classes as part of their duties. We're paying for their expertise — residents should benefit from it directly.",
+                icon: "🎓",
+              },
+            ].map((p) => (
+              <div
+                key={p.title}
+                className="flex gap-4 p-6 rounded-xl border border-purple-primary/10 bg-white shadow-sm"
+              >
+                <div className="text-3xl flex-shrink-0">{p.icon}</div>
+                <div>
+                  <h3 className="text-xl font-bold text-purple-primary mb-2">
+                    {p.title}
+                  </h3>
+                  <p className="text-gray-700">{p.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
 
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-charcoal mb-6">

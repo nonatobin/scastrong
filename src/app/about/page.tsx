@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Nona Tobin",
   description:
-    "Nona Tobin — SCA resident since 2004, elected to Board in 2017 with 2,000+ votes, career in HR, municipal management, and non-judicial dispute resolution.",
+    "Nona Tobin — retired Director of Human Resources for the City of San Jose, PeopleSoft Executive Policy Committee Chair, SCA resident since 2004. Uniquely qualified to deliver AI-enabled HOA governance.",
 };
 
 export default function AboutPage() {
@@ -67,27 +67,33 @@ export default function AboutPage() {
           </div>
         </section>
 
+        {/* 2026 Qualifications — From the Ballot Statement */}
         <section className="mb-10">
           <h2 className="text-3xl font-bold text-charcoal mb-6">
-            Professional Background
+            Why I Am Uniquely Qualified
           </h2>
-          <div className="space-y-4 text-gray-700">
-            <p>Before retiring to SCA, Nona&apos;s career spanned:</p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>Human Resources:</strong> Decades of experience managing people,
-                resolving workplace disputes, and building fair policies.
-              </li>
-              <li>
-                <strong>Municipal Management:</strong> Understanding how government and
-                quasi-governmental organizations should operate — transparently and
-                accountably.
-              </li>
-              <li>
-                <strong>Non-Judicial Dispute Resolution:</strong> Professional mediation
-                experience that could save SCA hundreds of thousands in legal fees.
-              </li>
-            </ul>
+          <div className="bg-gradient-to-br from-purple-primary/5 to-gold/5 rounded-2xl p-8 border border-purple-primary/10">
+            <div className="space-y-4 text-gray-700 text-lg leading-relaxed">
+              <p>
+                Delivering an AI-enabled governance model that successfully puts management in its
+                proper place requires deep operational and technological expertise.
+              </p>
+              <p>
+                As the retired <strong>Director of Human Resources for the City of San Jose</strong>{" "}
+                (managing an 8,000-employee civil service system) and the <strong>Chair of the
+                Executive Policy Committee for the installation of PeopleSoft</strong> (a massive
+                enterprise management software), I have a proven track record of using technology to
+                streamline large bureaucracies and increase efficiency.
+              </p>
+              <p>
+                Coupled with a decade of intensive legal research and forensic investigation
+                uncovering SCA governance failures, caused by managers, agents and attorneys allowed
+                an unlawful level of authority, and practical experience, such as a former restaurant
+                owner and SCA Ladies Golf Club Treasurer, I possess the exact skill set needed to
+                dismantle staff overreach and to implement the modern AI solutions required to
+                permanently shift the balance of power so that owners are always in control.
+              </p>
+            </div>
           </div>
         </section>
 
